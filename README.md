@@ -1,6 +1,6 @@
 # Sooraj Gupta
 
-**Full-stack engineer · Founding engineer at [Vimaksh](https://vimaksh.in/)**
+**Full-stack engineer**
 
 I've built and shipped web applications and a mobile app for both iOS and Android.
 
